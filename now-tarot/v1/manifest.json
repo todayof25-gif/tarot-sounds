@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "featured": ["true_feelings", "reunion_chance", "destined_2026"],
+  "stories": [
+    {
+      "id": "true_feelings",
+      "masterId": "eunwoo",
+      "category": "love",
+      "interestCount": 84320,
+      "cutCount": 10,
+      "titles": {
+        "kr": "그 사람의 진짜 속마음, 나를 어떻게 생각할까?",
+        "en": "What are their true feelings? What do they really think of me?",
+        "ja": "あの人の本当の気持ち、私のことをどう思ってる？"
+      }
+    },
+    {
+      "id": "reunion_chance",
+      "masterId": "pixel",
+      "category": "love",
+      "interestCount": 71200,
+      "cutCount": 9,
+      "titles": {
+        "kr": "다시 전 연인한테 연락이 올까요?",
+        "en": "Will my ex-lover contact me again?",
+        "ja": "別れたあの人から連絡は来る？"
+      }
+    },
+    {
+      "id": "destined_2026",
+      "masterId": "luna",
+      "category": "love",
+      "interestCount": 66800,
+      "cutCount": 8,
+      "titles": {
+        "kr": "올 해 새로 찾아올 인연이 있을까?",
+        "en": "Will I meet someone new this year?",
+        "ja": "今年、新しい出会いはある？"
+      }
+    }
+  ]
+}

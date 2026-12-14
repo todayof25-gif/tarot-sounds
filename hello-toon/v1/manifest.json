@@ -1,0 +1,506 @@
+{
+  "version": 1,
+  "featured": [
+    "toon1",
+    "toon2",
+    "toon3",
+    "toon4"
+  ],
+  "toons": [
+    {
+      "id": "toon1",
+      "isNew": false,
+      "isUp": true,
+      "availability": {
+        "status": "released"
+      },
+      "author": "타은우 x HelloTarot",
+      "genre": "에듀툰/일상",
+      "authors": {
+        "kr": "타은우 x HelloTarot",
+        "en": "Ta Eun-woo x HelloTarot",
+        "ja": "タ・ウンウ × HelloTarot"
+      },
+      "genres": {
+        "kr": "에듀툰/일상",
+        "en": "Edu / Daily Life",
+        "ja": "教育/日常"
+      },
+      "titles": {
+        "kr": "황제의 타로 수업",
+        "en": "The Emperor's Tarot Lessons",
+        "ja": "皇帝のタロット授業"
+      },
+      "descriptions": {
+        "kr": "타로가 처음이라고요? 까칠한 타은우가 알려주는 기초 타로 상식!",
+        "en": "New to tarot? The prickly Ta Eun-woo teaches the basics!",
+        "ja": "タロット初心者？ツンなウンウが基礎を教える！"
+      },
+      "coverEpisodeId": "cover",
+      "episodes": [
+        {
+          "id": "ep1",
+          "date": "2026.01.07",
+          "likes": 1240,
+          "rating": 9.8,
+          "cutCount": 10,
+          "titles": {
+            "kr": "1화 - 메이저 아르카나가 뭐야?",
+            "en": "Ep.1 - What are the Major Arcana?",
+            "ja": "第1話 - メジャーアルカナって何？"
+          },
+          "epigraphs": {
+            "kr": "운명은 카드가 뒤집힐 때 시작된다.",
+            "en": "Fate begins when a card turns over.",
+            "ja": "運命はカードがめくられた瞬間に始まる。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "운명은 카드가 뒤집힐 때 시작된다.",
+              "망설임이 길수록 선택은 더 조용해진다.",
+              "눈을 감아도 마음은 이미 한 장을 골랐다.",
+              "흔들리는 건 길이 아니라 나의 용기다.",
+              "답은 멀지 않다, 오늘의 한 장이 말해준다."
+            ],
+            "en": [
+              "Fate begins when a card turns over.",
+              "The longer you hesitate, the quieter your choice becomes.",
+              "Even with eyes closed, the heart has already chosen.",
+              "What wavers is not the path, but your courage.",
+              "The answer is near; today's card speaks."
+            ],
+            "ja": [
+              "運命はカードがめくられた瞬間に始まる。",
+              "迷いが長いほど、選択は静かになる。",
+              "目を閉じても、心はもう一枚を選んでいる。",
+              "揺れているのは道ではなく、勇気だ。",
+              "答えは遠くない、今日の一枚が語る。"
+            ]
+          }
+        },
+        {
+          "id": "ep2",
+          "date": "2026.01.15",
+          "likes": 980,
+          "rating": 9.7,
+          "cutCount": 10,
+          "titles": {
+            "kr": "2화 - 바보(The Fool) 카드의 비밀",
+            "en": "Ep.2 - The Secret of The Fool Card",
+            "ja": "第2話 - 愚者(The Fool)カードの秘密"
+          },
+          "epigraphs": {
+            "kr": "한 장의 바보가, 선택의 용기를 시험한다.",
+            "en": "The Fool tests your courage to choose.",
+            "ja": "愚者は選ぶ勇気を試す。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "한 장의 바보가, 선택의 용기를 시험한다.",
+              "망설임 끝에 남는 건, 첫걸음의 가벼움이다.",
+              "길이 보이지 않아도, 발끝은 앞으로 향한다.",
+              "규칙을 모를 때, 운명은 더 솔직해진다.",
+              "지금의 모험이, 내일의 답을 만든다."
+            ],
+            "en": [
+              "The Fool tests your courage to choose.",
+              "When you stop hesitating, the path appears.",
+              "Even without a map, your heart knows where to go.",
+              "New beginnings feel light, but they change everything.",
+              "Take the first step; the answer follows."
+            ],
+            "ja": [
+              "愚者は選ぶ勇気を試す。",
+              "迷いをほどくと、道が現れる。",
+              "地図がなくても、心は行き先を知っている。",
+              "軽い一歩が、運命を大きく動かす。",
+              "まず踏み出せば、答えはついてくる。"
+            ]
+          }
+        },
+        {
+          "id": "ep3",
+          "date": "2026.12.14",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 10,
+          "titles": {
+            "kr": "3화 - 마법사의 콩 한 알",
+            "en": "Ep.3 - The Magician’s Bean",
+            "ja": "第3話 - 魔術師と一粒の豆"
+          },
+          "epigraphs": {
+            "kr": "지난 시간, 바보는 절벽 앞에서 한 걸음을 뗐지.",
+            "en": "Last time, the Fool took that first step.",
+            "ja": "前回、愚者は崖の手前で一歩を踏み出した。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "지난 시간, 바보는 절벽 앞에서 한 걸음을 뗐지.",
+              "그런데 견습생에게 주어진 건…",
+              "제법 그럴듯한 주문이었다.",
+              "시키지도 않은 두 번째 도구를 집어 들었다.",
+              "마법사의 재주란, 생각을 행동으로 옮기는 힘."
+            ],
+            "en": [
+              "Last time, the Fool took that first step.",
+              "And what did the apprentice get?",
+              "It was a perfectly good incantation.",
+              "No one had to tell him which tool to pick up next.",
+              "The Magician turns an idea into action."
+            ],
+            "ja": [
+              "前回、愚者は崖の手前で一歩を踏み出した。",
+              "ところが、見習いに渡されたのは……",
+              "呪文だけは一人前だった。",
+              "次の道具は、自分で選んだ。",
+              "思いつきを行動に移す力。それが魔術師の才だ。"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "toon2",
+      "isNew": true,
+      "isUp": true,
+      "availability": {
+        "status": "released"
+      },
+      "author": "타리나 x HelloTarot",
+      "genre": "로맨스",
+      "authors": {
+        "kr": "타리나 x HelloTarot",
+        "en": "Tarina x HelloTarot",
+        "ja": "タリナ × HelloTarot"
+      },
+      "genres": {
+        "kr": "로맨스",
+        "en": "Romance",
+        "ja": "ロマンス"
+      },
+      "titles": {
+        "kr": "연애의 정방향",
+        "en": "Love in Upright",
+        "ja": "恋の正位置"
+      },
+      "descriptions": {
+        "kr": "짝사랑 성공 확률 0%? 타로카드로 운명을 바꾸는 로맨스 웹툰",
+        "en": "0% chance for a crush? A romance webtoon that changes fate with tarot.",
+        "ja": "片思い成功率0%？タロットで運命を変えるロマンス"
+      },
+      "coverEpisodeId": "cover",
+      "episodes": [
+        {
+          "id": "ep1",
+          "date": "2026.12.14",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 10,
+          "titles": {
+            "kr": "1화 - 그 남자의 속마음",
+            "en": "Ep.1 - His True Feelings",
+            "ja": "第1話 - 彼の本音"
+          },
+          "epigraphs": {
+            "kr": "차도윤의 회의는 늘 예정보다 일찍 끝났다.",
+            "en": "Cha Doyun’s meetings always ended early.",
+            "ja": "チャ・ドユンの会議は、いつも予定より早く終わった。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "차도윤의 회의는 늘 예정보다 일찍 끝났다.",
+              "고양이 쪽으로 기울던 우산을, 도윤은 아직 기억한다.",
+              "이번엔 그가 먼저 걸음을 멈췄다.",
+              "시아가 전화를 끊을 때까지, 딱 그만큼만 더 망설였다.",
+              "그가 주워 든 건 카드 한 장. 꺼내려는 말은 3년 치였다."
+            ],
+            "en": [
+              "Cha Doyun’s meetings always ended early.",
+              "Doyun still remembers that umbrella tilting toward the kitten.",
+              "This time, he was the one who stopped.",
+              "He gave himself until the end of her call.",
+              "He’d picked up one card. He had three years’ worth of words."
+            ],
+            "ja": [
+              "チャ・ドユンの会議は、いつも予定より早く終わった。",
+              "子猫の方に傾いた傘を、ドユンは今も覚えている。",
+              "今度は彼が足を止めた。",
+              "シアが電話を切るまで。ためらうのは、そこまでだ。",
+              "拾ったのは一枚のカード。伝えたいのは三年分の言葉。"
+            ]
+          }
+        },
+        {
+          "id": "ep2",
+          "date": "2026.12.14",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 10,
+          "titles": {
+            "kr": "2화 - 운명의 카드",
+            "en": "Ep.2 - The Card of Destiny",
+            "ja": "第2話 - 運命のカード"
+          },
+          "epigraphs": {
+            "kr": "겨우 카드 한 장인데, 얼굴이 화끈거렸다.",
+            "en": "One little card, and my face was burning.",
+            "ja": "たった一枚のカードに、頬が熱くなった。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "겨우 카드 한 장인데, 얼굴이 화끈거렸다.",
+              "대표님은 농담을 할 때도 저런 눈빛일까.",
+              "“지금 우리한테는 어떤 뜻입니까?”",
+              "“그 사람이 지금 당신 앞에 서 있을 수도 있잖아.”",
+              "한 사람 몫의 코트 아래, 두 사람의 발이 보폭을 맞췄다."
+            ],
+            "en": [
+              "One little card, and my face was burning.",
+              "Did he always look so serious when he teased someone?",
+              "“What does it mean for us, right now?”",
+              "“Maybe the one you’re looking for is standing right in front of you.”",
+              "Beneath one coat, two sets of footsteps fell into rhythm."
+            ],
+            "ja": [
+              "たった一枚のカードに、頬が熱くなった。",
+              "社長は冗談を言う時も、こんな目をするのかな。",
+              "「今の僕たちに当てはめると、どういう意味ですか？」",
+              "「運命の人が今、目の前にいるかもしれないでしょう」",
+              "一人分のコートの下、二人の歩幅が揃った。"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "toon3",
+      "isNew": true,
+      "isUp": true,
+      "availability": {
+        "status": "released"
+      },
+      "author": "세라피나 x HelloTarot",
+      "genre": "힐링/미스터리",
+      "authors": {
+        "kr": "세라피나 x HelloTarot",
+        "en": "Seraphina x HelloTarot",
+        "ja": "セラフィナ × HelloTarot"
+      },
+      "genres": {
+        "kr": "힐링/미스터리",
+        "en": "Healing / Mystery",
+        "ja": "癒し/ミステリー"
+      },
+      "titles": {
+        "kr": "밤 12시의 상담소",
+        "en": "Midnight Counseling Room",
+        "ja": "夜12時の相談所"
+      },
+      "descriptions": {
+        "kr": "지친 영혼들을 위로하는 미스터리 치유물. 당신의 이야기도 들려주세요.",
+        "en": "A mysterious healing story that comforts tired souls. Tell your story.",
+        "ja": "疲れた魂を癒すミステリーヒーリング。あなたの話も聞かせて。"
+      },
+      "coverEpisodeId": "cover",
+      "episodes": [
+        {
+          "id": "ep1",
+          "date": "2026.12.14",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 10,
+          "titles": {
+            "kr": "1화 - 달이 뜨면 문이 열린다",
+            "en": "Ep.1 - When the Moon Rises, the Door Opens",
+            "ja": "第1話 - 月が昇ると扉が開く"
+          },
+          "epigraphs": {
+            "kr": "오늘도 잠 대신 캔 커피 하나.",
+            "en": "Another can of coffee in place of sleep.",
+            "ja": "今夜も眠りの代わりに、缶コーヒーを一本。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "오늘도 잠 대신 캔 커피 하나.",
+              "문이 열리자 라벤더 향이 밀려왔다.",
+              "“마침 차가 가장 맛있게 우러난 참이에요.”",
+              "“그림자가 무거워 보여서요. 땅에 꺼질 만큼.”",
+              "서은조는 바보 카드를 내려놓고 오래된 인사를 건넸다."
+            ],
+            "en": [
+              "Another can of coffee in place of sleep.",
+              "A wave of lavender rushed out to meet him.",
+              "“You’re just in time. The tea’s ready.”",
+              "“Your shadow looks heavy enough to sink through the floor.”",
+              "Seo Eun-jo laid down the Fool and spoke a long overdue greeting."
+            ],
+            "ja": [
+              "今夜も眠りの代わりに、缶コーヒーを一本。",
+              "扉が開くとラベンダーの香りが押し寄せた。",
+              "「ちょうどお茶がおいしく入ったところです」",
+              "「影が重たそうだから。地面に沈んでしまいそうなくらい」",
+              "ソ・ウンジョは愚者のカードを置き、ずっと言えなかった挨拶をした。"
+            ]
+          }
+        },
+        {
+          "id": "ep2",
+          "date": "2026.12.14",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 10,
+          "titles": {
+            "kr": "2화 - 별빛 차와 바보 카드",
+            "en": "Ep.2 - Starlight Tea and The Fool",
+            "ja": "第2話 - 星明かりのお茶と愚者のカード"
+          },
+          "epigraphs": {
+            "kr": "그런데 대체 어떻게 집에 돌아왔지?",
+            "en": "But how on earth did I get home?",
+            "ja": "でも、一体どうやって家に帰ったんだ？"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "그런데 대체 어떻게 집에 돌아왔지?",
+              "영업시간은 자정부터 새벽 다섯 시까지.",
+              "“그럼, 제가 내야 할 찻값은 얼마입니까?”",
+              "“이미 떨어져 본 적이 있으니까.”",
+              "그녀는 바보가 멘 배낭 속을 들여다보듯 그를 보았다."
+            ],
+            "en": [
+              "But how on earth did I get home?",
+              "Open from midnight to five in the morning.",
+              "“Then how much do I owe you?”",
+              "“Because he’s fallen before.”",
+              "She looked straight at him, as if she could see inside the Fool’s pack."
+            ],
+            "ja": [
+              "でも、一体どうやって家に帰ったんだ？",
+              "営業時間は午前０時から５時まで。",
+              "「それで、お茶代はいくらですか？」",
+              "「一度、落ちたことがあるから」",
+              "愚者の背負った袋を見透かすように、彼女は彼を見た。"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "toon4",
+      "isNew": true,
+      "isUp": true,
+      "availability": {
+        "status": "released"
+      },
+      "author": "냥냥펀치 x HelloTarot",
+      "genre": "개그/동물",
+      "authors": {
+        "kr": "냥냥펀치 x HelloTarot",
+        "en": "NyangNyang Punch x HelloTarot",
+        "ja": "ニャンニャンパンチ × HelloTarot"
+      },
+      "genres": {
+        "kr": "개그/동물",
+        "en": "Comedy / Animals",
+        "ja": "ギャグ/動物"
+      },
+      "titles": {
+        "kr": "오늘의 운세 냥이",
+        "en": "Today's Fortune Cat",
+        "ja": "今日の運勢にゃん"
+      },
+      "descriptions": {
+        "kr": "귀여운 고양이가 점쳐주는 하루! 매일매일 확인하세요.",
+        "en": "A cute cat tells your day! Check in every day.",
+        "ja": "可愛い猫が占う一日！毎日チェックしてね。"
+      },
+      "coverEpisodeId": "cover",
+      "episodes": [
+        {
+          "id": "ep1",
+          "date": "2026.12.14",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 12,
+          "titles": {
+            "kr": "1화 - 츄르가 모자라",
+            "en": "Ep.1 - Not Enough Churu",
+            "ja": "第1話 - ちゅ〜るが足りない"
+          },
+          "epigraphs": {
+            "kr": "택시는 한 대도 안 잡혔다. 대신 빗속에서 누가 울었다.",
+            "en": "There wasn’t a single cab. Then I heard a little cry in the rain.",
+            "ja": "タクシーは捕まらない。代わりに雨の中で小さな鳴き声がした。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "택시는 한 대도 안 잡혔다. 대신 빗속에서 누가 울었다.",
+              "앞발 하나에 발목이 잡혔다.",
+              "녀석이 내 휴대폰을 꾹 눌렀다.",
+              "‘환영한다, 집사 1호. 첫 운세는 츄르가 모자라다.’",
+              "넘어짐 주의 알림은, 넘어진 다음에야 봤다.",
+              "등 뒤에서 그가 뭐라고 했지만, 주머니가 먼저 울렸다."
+            ],
+            "en": [
+              "There wasn’t a single cab. Then I heard a little cry in the rain.",
+              "One paw was all it took to stop me.",
+              "Then a paw landed squarely on my phone.",
+              "“Welcome, Human No. 1. Your first fortune? Not enough Churu.”",
+              "I saw the slip warning after I slipped.",
+              "He called after me, but my pocket chimed louder."
+            ],
+            "ja": [
+              "タクシーは捕まらない。代わりに雨の中で小さな鳴き声がした。",
+              "前足ひとつで、引き留められた。",
+              "その肉球が、今度はスマホをぽんと押した。",
+              "「ようこそ、下僕１号。最初の運勢は、ちゅ〜る不足だ」",
+              "転倒注意の通知を見たのは、転んだ後だった。",
+              "背中に声が飛んできた。けれどポケットの音が勝った。"
+            ]
+          }
+        },
+        {
+          "id": "ep2",
+          "date": "2026.12.14",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 10,
+          "titles": {
+            "kr": "2화 - 개사료는 거절한다",
+            "en": "Ep.2 - I Refuse Dog Food",
+            "ja": "第2話 - ドッグフードはお断りだニャ"
+          },
+          "epigraphs": {
+            "kr": "계산대 앞에서 그 남자를 또 만났다.",
+            "en": "There he was again, right in front of me at the register.",
+            "ja": "レジの前に、またあの人がいた。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "계산대 앞에서 그 남자를 또 만났다.",
+              "미션 성공. 보상은 이불의 안녕.",
+              "묘르신으로 이름 등록 완료. 그리고 다음 날 아침…",
+              "다시 만난 남자는 ‘직업이라서요’라며 웃다가 내 휴대폰을 봤다.",
+              "그가 서둘러 나간 뒤, ‘북쪽으로 가면 귀인을 만난다’는 알림이 떴다."
+            ],
+            "en": [
+              "There he was again, right in front of me at the register.",
+              "Mission complete. My reward was a dry duvet.",
+              "Name registered. Myoreusin. And the next morning…",
+              "“It’s my job,” he smiled. Then he saw my phone.",
+              "He hurried out. My phone chimed. “Go north to meet your benefactor.”"
+            ],
+            "ja": [
+              "レジの前に、またあの人がいた。",
+              "任務完了。報酬は布団の無事。",
+              "ミョルシンで名前登録完了。そして翌朝……",
+              "「仕事ですから」と笑った彼が、私のスマホに目をやった。",
+              "彼が足早に去ると、通知が来た。「北へ行けば恩人に会う」"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

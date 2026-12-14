@@ -1,0 +1,4 @@
+# Keep newly imported manuscripts out of the public tree.
+# Existing free chapters stay tracked. Check policy before adding a chapter.
+/tanovel/v1/series/*/chapters/*/*.txt
+__pycache__/
