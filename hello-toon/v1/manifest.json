@@ -157,6 +157,49 @@
               "思いつきを行動に移す力。それが魔術師の才だ。"
             ]
           }
+        },
+        {
+          "id": "ep4",
+          "date": "2026.12.24",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 12,
+          "titles": {
+            "kr": "4화 - 콩잎이 떨리는 밤",
+            "en": "Ep.4 - The Night the Leaves Trembled",
+            "ja": "第4話 - 豆の葉がふるえた夜"
+          },
+          "epigraphs": {
+            "kr": "카드에 귀를 대고 한참을 기다렸다.",
+            "en": "I’d had my ear to card number two for ages.",
+            "ja": "ずいぶん長いこと、カードに耳を当てていた。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "카드에 귀를 대고 한참을 기다렸다.",
+              "어제는 물 한 모금에 쑥 자랐는데.",
+              "나도 눈을 감았다. 하나, 둘, 셋. 다시 떴다.",
+              "아까부터 뺨 한쪽만 서늘했다.",
+              "책 한 권 뒤에서, 콩잎이 잠잠해졌다.",
+              "이번 목소리는 서가 끝에서도 들릴 것 같았다."
+            ],
+            "en": [
+              "I’d had my ear to card number two for ages.",
+              "Yesterday a sip of water did the trick.",
+              "I closed my eyes too. One, two, three. I looked again.",
+              "All this time, just one cheek had felt cold.",
+              "Behind the book, the leaves went still.",
+              "This voice could carry clear across the library."
+            ],
+            "ja": [
+              "ずいぶん長いこと、カードに耳を当てていた。",
+              "昨日は一口のお水ですくすく育ったのに。",
+              "ぼくも目を閉じた。一、二、三。もう一度見た。",
+              "そういえば、さっきから片方のほっぺだけ冷たい。",
+              "本の陰で、豆の葉はぴたりと止まった。",
+              "今度の声は、書庫の端まで届きそうだった。"
+            ]
+          }
         }
       ]
     },
@@ -270,6 +313,55 @@
               "一人分のコートの下、二人の歩幅が揃った。"
             ]
           }
+        },
+        {
+          "id": "ep3",
+          "date": "2026.12.24",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 16,
+          "titles": {
+            "kr": "3화 - 위험한 제안",
+            "en": "Ep.3 - A Dangerous Proposal",
+            "ja": "第3話 - 危険な提案"
+          },
+          "epigraphs": {
+            "kr": "대표님 댁은 반대 방향이었다.",
+            "en": "His house was the other way.",
+            "ja": "代表の家は反対方向だった。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "대표님 댁은 반대 방향이었다.",
+              "핸들을 쥔 손등까지 신경 쓰였다.",
+              "“주말에 회사를 여는 건 낭비니까. 커피는 내가 내리죠.”",
+              "문이 열렸다. 어제보다 더 위험했다.",
+              "드르륵. 맞은편 빈자리를 두고 의자가 내 옆으로 왔다.",
+              "타닥, 타닥. 소매가 스칠 때마다 글자가 뿌옇게 번졌다.",
+              "“가까우면, 싫습니까?” 그가 의자를 돌렸다.",
+              "귓가에서 그가 작게 웃었다."
+            ],
+            "en": [
+              "His house was the other way.",
+              "Even the hand on the wheel was getting to me.",
+              "“Why open the office on a weekend? I’ll make coffee.”",
+              "The door opened. I was in even more trouble.",
+              "A chair scraped. He’d picked the seat right beside me.",
+              "Tap, tap. Each brush of his sleeve blurred the words.",
+              "“Does it bother you?” He turned his chair to face me.",
+              "I heard a low chuckle by my ear."
+            ],
+            "ja": [
+              "代表の家は反対方向だった。",
+              "ハンドルを握る手の甲まで気になった。",
+              "「週末に会社を開けるのは無駄だ。コーヒーは俺が淹れる」",
+              "ドアが開いた。昨日よりもっと危険だった。",
+              "ガタッ。向かいの席は空いてるのに、椅子が私の隣に来た。",
+              "カタ、カタ。袖が触れるたびに文字がぼやけた。",
+              "「近いのは、嫌ですか？」彼が椅子をこちらに向けた。",
+              "耳元で、彼が小さく笑った。"
+            ]
+          }
         }
       ]
     },
@@ -381,6 +473,58 @@
               "「それで、お茶代はいくらですか？」",
               "「一度、落ちたことがあるから」",
               "愚者の背負った袋を見透かすように、彼女は彼を見た。"
+            ]
+          }
+        },
+        {
+          "id": "ep3",
+          "date": "2026.12.24",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 18,
+          "titles": {
+            "kr": "3화 - 가시를 삼킨 여자",
+            "en": "Ep.3 - The Woman Who Swallowed Thorns",
+            "ja": "第3話 - 棘（とげ）を飲み込んだ女"
+          },
+          "epigraphs": {
+            "kr": "감시라는 핑계로 지혁은 또 찻잔을 비웠다.",
+            "en": "Here on “surveillance,” Ji-hyeok had drained another cup.",
+            "ja": "「監視」と称して、ジヒョクはまた一杯飲み干した。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "감시라는 핑계로 지혁은 또 찻잔을 비웠다.",
+              "“어서 오세요.” 은조가 마른 꽃을 내려놓았다.",
+              "지혁이 입을 열려다 은조의 눈길에 멈췄다.",
+              "“이름은 묻지 않을게요.”",
+              "컵을 내려놓은 손이 다시 떨렸다.",
+              "“이사님 앞에선 제가 무능하고 게으르다고 했어요.”",
+              "은조는 태블릿에서 눈을 들어 손님과 눈을 맞췄다.",
+              "“여왕의 검끝이 어디를 향하는지 보세요.”",
+              "이번엔 아무도 울음이 그치길 재촉하지 않았다."
+            ],
+            "en": [
+              "Here on “surveillance,” Ji-hyeok had drained another cup.",
+              "“Welcome.” Eun-jo put down the dried flowers.",
+              "A glance from Eun-jo stopped Ji-hyeok mid-question.",
+              "“I won’t ask your name.”",
+              "The hand that had set down the cup trembled again.",
+              "“They told the director I was lazy and incompetent.”",
+              "Eun-jo looked up from the tablet and met her gaze.",
+              "“Look where the tip of her sword points.”",
+              "For once, she could cry for as long as she needed."
+            ],
+            "ja": [
+              "「監視」と称して、ジヒョクはまた一杯飲み干した。",
+              "「いらっしゃいませ」ウンジョはドライフラワーを置いた。",
+              "口を開きかけたジヒョクを、ウンジョが目で制した。",
+              "「お名前は伺いません」",
+              "カップを置いた手が、またふるえた。",
+              "「役員の前で、私は無能で怠け者だと言われました」",
+              "ウンジョは画面から顔を上げ、客の目を見つめた。",
+              "「女王の剣先がどこを向いているか、見てください」",
+              "今度は誰も、泣きやむように急かさなかった。"
             ]
           }
         }
@@ -497,6 +641,61 @@
               "ミョルシンで名前登録完了。そして翌朝……",
               "「仕事ですから」と笑った彼が、私のスマホに目をやった。",
               "彼が足早に去ると、通知が来た。「北へ行けば恩人に会う」"
+            ]
+          }
+        },
+        {
+          "id": "ep3",
+          "date": "2026.12.24",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 20,
+          "titles": {
+            "kr": "3화 - 북쪽의 귀인은 누구?",
+            "en": "Ep.3 - Who Is the Benefactor to the North?",
+            "ja": "第3話 - 北の貴人は誰？"
+          },
+          "epigraphs": {
+            "kr": "어제 그 훈남은 아니라더니. 북쪽이면 우리 회사잖아?",
+            "en": "So it’s not yesterday’s cutie. But north? That’s my office!",
+            "ja": "昨日のイケメンじゃないんだ。でも北って、うちの会社？"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "어제 그 훈남은 아니라더니. 북쪽이면 우리 회사잖아?",
+              "“남자는 숱이 생명”이라던 그분이 거울을 꺼냈다.",
+              "‘이쁜이’라니. 심지어 애칭도 있어!",
+              "돌풍 한 번에 ‘이쁜이’는 난간 밖으로 날아갔다.",
+              "하늘만 봤다고, 하늘만 봤다고 하자.",
+              "아차, 말실수. 옥상 반 바퀴를 돌자 폰이 울렸다.",
+              "귀인이 부장님이라니! “제가 몰래 이쁜이 찾아올게요!”",
+              "1층 철쭉 덤불을 뒤진 지 꼭 30분 만이었다.",
+              "백화점 상품권 10만 원! 퇴근길엔 묘르신 간식부터 샀다.",
+              "복권은 식탁에 고이 모셔 두고 나는 잠이 들었다."
+            ],
+            "en": [
+              "So it’s not yesterday’s cutie. But north? That’s my office!",
+              "Mr. “A man is only as good as his hair” took out a mirror.",
+              "Precious? He even had a pet name for it!",
+              "One gust, and Precious sailed over the railing.",
+              "Just say you were looking at the sky. The SKY.",
+              "Oops. Half a lap around the roof, and my phone buzzed.",
+              "Him?! “I’ll find Precious. No one else has to know!”",
+              "It took thirty minutes in the azaleas downstairs.",
+              "A ₩100,000 gift voucher! First stop, treats for Myoreusin.",
+              "I laid my ticket carefully on the table and fell asleep."
+            ],
+            "ja": [
+              "昨日のイケメンじゃないんだ。でも北って、うちの会社？",
+              "「男は毛量が命」が口癖の部長が、鏡を取り出した。",
+              "かわい子ちゃんって、愛称まであるの⁉",
+              "一陣の風で、かわい子ちゃんは手すりの向こうへ。",
+              "空しか見てない。そう言おう、空しか。",
+              "しまった、失言。屋上を半周したところでスマホが鳴った。",
+              "貴人が部長⁉「私がこっそり探してきます！」",
+              "一階のツツジの茂みを探すこと、ちょうど三十分。",
+              "十万ウォン分の商品券！　帰りにまずは猫のおやつを買った。",
+              "ロトの券を大切に食卓に置いて、私は眠りについた。"
             ]
           }
         }
