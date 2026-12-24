@@ -200,6 +200,52 @@
               "今度の声は、書庫の端まで届きそうだった。"
             ]
           }
+        },
+        {
+          "id": "ep5",
+          "date": "2026.12.25",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 14,
+          "titles": {
+            "kr": "5화 - 빵 속에 든 햇살",
+            "en": "Ep.5 - Sunshine in a Bread Roll",
+            "ja": "第5話 - パンの中のおひさま"
+          },
+          "epigraphs": {
+            "kr": "빵은 세 개.\n난 벌써 제일 큰 걸 골랐다.",
+            "en": "Three rolls. I’d already\npicked out the biggest.",
+            "ja": "パンは三つ。\n一番大きいのはぼくのだ。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "빵은 세 개.\n난 벌써 제일 큰 걸 골랐다.",
+              "갓 구운 빵을 반으로 가르자\n김이 모락모락 났다.",
+              "밀밭이 눈앞에서 봄으로 돌아갔다.",
+              "바람이 풍차를 돌리고,\n맷돌이 밀을 가루로 빻았다.",
+              "아까는 구멍밖에 안 보였는데.",
+              "아까부터 배에서 천둥이 친 건\n선생님이었으니까.",
+              "다음 카드의 주인공이\n조용히 입가를 훔쳤다."
+            ],
+            "en": [
+              "Three rolls. I’d already\npicked out the biggest.",
+              "Steam curled out as\nI broke the roll in two.",
+              "Before my eyes, the field\nslipped back into spring.",
+              "Wind turned the sails.\nThe millstones ground the wheat.",
+              "All I’d seen were holes.",
+              "After all, it was his tummy\nthat had been thundering.",
+              "The star of the next card\nquietly wiped his mouth."
+            ],
+            "ja": [
+              "パンは三つ。\n一番大きいのはぼくのだ。",
+              "焼きたてのパンを割ると、\n湯気がふわっと立ち上った。",
+              "目の前の麦畑が、\n春へと巻き戻っていった。",
+              "風が風車を回し、\n石臼が小麦を粉にした。",
+              "さっきは穴しか見えなかったのに。",
+              "だって、雷みたいに鳴ったのは\n先生のおなかだもん。",
+              "次のカードの主役が、\nそっと口元をぬぐった。"
+            ]
+          }
         }
       ]
     },
@@ -360,6 +406,61 @@
               "カタ、カタ。袖が触れるたびに文字がぼやけた。",
               "「近いのは、嫌ですか？」彼が椅子をこちらに向けた。",
               "耳元で、彼が小さく笑った。"
+            ]
+          }
+        },
+        {
+          "id": "ep4",
+          "date": "2026.12.25",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 20,
+          "titles": {
+            "kr": "4화 - 숨 쉬는 거리",
+            "en": "Ep.4 - Breathing Distance",
+            "ja": "第4話 - 息をする距離"
+          },
+          "epigraphs": {
+            "kr": "키보드 소리는 벌써 평소 속도였다.",
+            "en": "His typing was already\nback to its usual rhythm.",
+            "ja": "キーボードの音は\nもういつもどおりだった。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "키보드 소리는 벌써 평소 속도였다.",
+              "토요일엔 내 숨소리까지\n들릴 거리에 있던 사람이.",
+              "믹스커피 봉지를 뜯다\n나도 모르게 혼잣말이 샜다.",
+              "미나 씨가 나간 뒤였다.\n컵을 놓친 순간, 낯익은 목소리가 들렸다.",
+              "손등엔 찬물, 손목엔 따뜻한 손가락.",
+              "물기는 다 닦였는데\n그는 아직 내 손을 잡고 있었다.",
+              "조금은 볼 줄 안다고 하자,\n그가 불쑥 왼손을 내밀었다.",
+              "한 걸음. 싱크대가 등에 닿았다.",
+              "“알아요.” 복도에서 발소리가 지나갔다.\n귓가에 그의 숨이 닿았다.",
+              "문이 닫혔다.\n또 나만 롤러코스터에 남았다."
+            ],
+            "en": [
+              "His typing was already\nback to its usual rhythm.",
+              "On Saturday he’d been\nclose enough to hear me breathe.",
+              "I tore open a coffee packet.\nDid I say that out loud?",
+              "Mina had left. The mug slipped.\nI heard a familiar voice.",
+              "Cool water on my hand.\nWarm fingers around my wrist.",
+              "The handkerchief was damp.\nHe still held my hand.",
+              "I said I knew a little.\nOut came his left hand.",
+              "One step closer. The sink\npressed into my back.",
+              "“I know.” Footsteps in the hall.\nHis breath brushed my ear.",
+              "The door clicked shut.\nAlone on the roller coaster. Again."
+            ],
+            "ja": [
+              "キーボードの音は\nもういつもどおりだった。",
+              "土曜は私の息まで\n聞こえそうな距離にいたのに。",
+              "コーヒーの袋を破りながら、\nつい声に出していた。",
+              "ミナさんが出ていったあと、\nカップが滑った。\n聞き覚えのある声がした。",
+              "手の甲に冷たい水。\n手首には温かい指。",
+              "ハンカチが水を拭い取っても、\n手はつながったまま。",
+              "少しなら、と答えた途端、\n彼は左手を差し出した。",
+              "彼が一歩近づいて、\n背中が流し台に当たった。",
+              "「知ってます」\n廊下を足音が通り過ぎた。\n耳元に彼の吐息が触れた。",
+              "扉が閉まった。また私だけ、\nジェットコースターに乗ったまま。"
             ]
           }
         }
@@ -525,6 +626,64 @@
               "ウンジョは画面から顔を上げ、客の目を見つめた。",
               "「女王の剣先がどこを向いているか、見てください」",
               "今度は誰も、泣きやむように急かさなかった。"
+            ]
+          }
+        },
+        {
+          "id": "ep4",
+          "date": "2026.12.25",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 22,
+          "titles": {
+            "kr": "4화 - 가시를 뽑는 법",
+            "en": "Ep.4 - How to Remove Thorns",
+            "ja": "第4話 - 棘を抜く方法"
+          },
+          "epigraphs": {
+            "kr": "은조가 담요를 덮는 동안\n지혁은 떨어진 사원증을 주웠다.",
+            "en": "As Eun-jo tucked her in,\nJi-hyeok picked up a fallen ID.",
+            "ja": "ウンジョが毛布を掛ける間に、\nジヒョクは社員証を拾った。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "은조가 담요를 덮는 동안\n지혁은 떨어진 사원증을 주웠다.",
+              "“내일이면 또 싸워야 해요.\n우리가 대신 싸워 줄 수는 없어도요.”",
+              "“그냥 동네 오빠가 주는\n팁이라고 해 두죠.”",
+              "아침 햇살이 낡은 가죽 소파에 내렸다.",
+              "투박한 글씨를 한 줄씩 읽자\n손끝에 힘이 들어갔다.",
+              "오후 두 시. 카드 모서리가 손끝에 닿자\n은조의 목소리가 떠올랐다.",
+              "작은 목소리였다.\n한 번도 떨리지 않았다.",
+              "“이사님과 감사팀을 참조에 넣어\n메일도 써 뒀습니다.”",
+              "등 뒤의 고함은\n회전문 안에 두고 나왔다.",
+              "그날 밤, 민서의 문자가 도착했다.\n구석자리에서 찻잔이 멎었다.",
+              "“네, 형사님 메모 덕분이래요.”\n찻잔 속 지혁이 웃고 있었다."
+            ],
+            "en": [
+              "As Eun-jo tucked her in,\nJi-hyeok picked up a fallen ID.",
+              "“Tomorrow she’ll fight again.\nWe can’t fight for her.”",
+              "“Let’s call it a tip from\na guy in the neighborhood.”",
+              "Morning light spilled\nacross the old leather sofa.",
+              "Line by line, his rough writing\nsteadied her hands.",
+              "Two o’clock. She felt the card’s\nsharp corner and remembered\nEun-jo’s words.",
+              "Her voice was quiet.\nIt didn’t shake once.",
+              "“I’ve drafted an email and copied\nthe director and the audit team.”",
+              "She left the shouting behind\nas the revolving door turned.",
+              "Min-seo texted that night.\nIn the corner, a teacup stopped\nhalfway to a pair of lips.",
+              "“Yes. She says it was your note.”\nIn the tea, Ji-hyeok saw his\nown smile."
+            ],
+            "ja": [
+              "ウンジョが毛布を掛ける間に、\nジヒョクは社員証を拾った。",
+              "「明日もまた戦うんです。\n私たちが代わりに\n戦うことはできなくても」",
+              "「近所の兄ちゃんからの\n助言ってことにしましょう」",
+              "古い革のソファに\n朝の光が降り注いだ。",
+              "無骨な文字を一行ずつ追ううち、\n指先に力が戻ってきた。",
+              "午後二時。指にカードの角が触れ、\nウンジョの声がよみがえった。",
+              "小さな声だった。\n一度も震えなかった。",
+              "「取締役と監査チームを\n宛先に加えて、\nメールも用意しました」",
+              "背中に浴びた怒鳴り声は、\n回転扉の向こうに置いてきた。",
+              "その夜、ミンソから便りが届いた。\n隅の席で、カップを持つ手が\nぴたりと止まった。",
+              "「ええ、刑事さんの\nメモのおかげですって」\nお茶に映ったジヒョクが笑っていた。"
             ]
           }
         }
@@ -696,6 +855,64 @@
               "一階のツツジの茂みを探すこと、ちょうど三十分。",
               "十万ウォン分の商品券！　帰りにまずは猫のおやつを買った。",
               "ロトの券を大切に食卓に置いて、私は眠りについた。"
+            ]
+          }
+        },
+        {
+          "id": "ep4",
+          "date": "2026.12.25",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 22,
+          "titles": {
+            "kr": "4화 - 로또 말고 츄르또",
+            "en": "Ep.4 - Not Lotto, but Churutto",
+            "ja": "第4話 - ロトじゃなくてチュールト"
+          },
+          "epigraphs": {
+            "kr": "모서리 하나 안 접혔다.\n묘르신은 츄르만 보고 있었다.",
+            "en": "Not a single bent corner.\nMyoreusin eyed the treat.",
+            "ja": "角ひとつ折れていない。\nミョルシンはチュールに夢中だ。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "모서리 하나 안 접혔다.\n묘르신은 츄르만 보고 있었다.",
+              "세 번째 공, 23번.\n첫 줄에서 세 개가 내리 맞았다!",
+              "40번이 나왔다. 내 건 41번.\n왜 자꾸 하나씩 빗나가지?",
+              "달랑 세 개. 5등, 5천 원.\n딱 본전이었다.",
+              "가방 구석에 처박아 두고\n새까맣게 잊은 게 있었다.",
+              "그 아래 아주 작은 글씨로\n‘다음 기회에’라고 적혀 있었다.",
+              "징. 이불 밖에서\n묘르신의 알림이 울렸다.",
+              "바닥에 버린 복권을 주워 뒤집었다.\n웬 동물병원 광고였다.",
+              "가깝지, 검진비 굳지,\n그 보조개도 한 번 더 보지.",
+              "병원에 원피스가 웬 말이냐고?\n그냥… 예의상.",
+              "엘리베이터 앞에서 거울을 보느라\n또 그 눈빛을 놓쳤다."
+            ],
+            "en": [
+              "Not a single bent corner.\nMyoreusin eyed the treat.",
+              "The third ball was 23.\nThree in a row on the first line!",
+              "Next came 40. I had 41.\nHow was I off by one every time?",
+              "Fifth prize. Just 5,000 won.\nExactly what I’d spent.",
+              "There it was, long forgotten\nat the bottom of my bag.",
+              "Below that, in tiny print,\n“Better luck next time.”",
+              "Bzz. Just beyond the blanket,\na message from Myoreusin.",
+              "I picked it up and flipped it over.\nAn ad for an animal hospital?",
+              "Close by. Free checkup.\nAnd I’d see those dimples again.",
+              "Why wear a dress to the vet?\nJust… good manners.",
+              "By the elevator, I checked\nmy reflection and missed\nthat look again."
+            ],
+            "ja": [
+              "角ひとつ折れていない。\nミョルシンはチュールに夢中だ。",
+              "３個目は２３番。\n最初の一列で三つ連続だ！",
+              "次は４０番。私のは４１番。\nなんでいつも一つずれるの？",
+              "三つだけ。５等、五千ウォン。\nちょうど元が取れた。",
+              "バッグの底にしまったまま、\nすっかり忘れていたものがあった。",
+              "その下の小さな文字。\n「またの機会に」。",
+              "ブブッ。毛布の外で\nミョルシンからの通知が鳴った。",
+              "拾って裏返すと、\nなぜか動物病院の広告があった。",
+              "近いし、健診は無料だし、\nあのえくぼもまた見られるし。",
+              "病院にワンピース？\nほら、礼儀ってものが…。",
+              "エレベーターの前で鏡を見て、\nまたあの目を見逃した。"
             ]
           }
         }
