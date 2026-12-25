@@ -246,6 +246,61 @@
               "次のカードの主役が、\nそっと口元をぬぐった。"
             ]
           }
+        },
+        {
+          "id": "ep6",
+          "date": "2026.12.25",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 20,
+          "titles": {
+            "kr": "6화 - 왕관이 일하는 곳",
+            "en": "Ep.6 - A Crown at Work",
+            "ja": "第6話 - 王冠の仕事場"
+          },
+          "epigraphs": {
+            "kr": "초상화처럼 턱을 쭉 내밀었다.",
+            "en": "I stuck my chin out\njust like the portrait.",
+            "ja": "肖像画のまねをして、\nぐっとあごを突き出した。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "초상화처럼 턱을 쭉 내밀었다.",
+              "왕관을 쓰고 첫발을 떼자\n책상이 덜컹했다.",
+              "두 번을 더 놓아 봐도\n내 부리만 아팠다.",
+              "떨어지기 전에 선생님이\n구슬을 받아 주셨다.",
+              "날개가 벌써 후들거렸다.",
+              "내가 가진 종이는 딱 하나였다.",
+              "콩잎 두 장이 나란히\n고개를 들고 있었다.",
+              "화분에 쿵, 부딪치기라도 하면\n큰일이니까.",
+              "길 밖에는 콩잎 두 장.\n길 안에는 내 구슬.",
+              "그때 5번 교황 카드에서\n낯선 목소리가 났다."
+            ],
+            "en": [
+              "I stuck my chin out\njust like the portrait.",
+              "One step in my crown\nand the desk lurched.",
+              "Two more tries. All I got\nwas a sore beak.",
+              "My teacher caught it\njust before it fell.",
+              "My wings were shaking already.",
+              "I had just one piece of paper.",
+              "Both leaves stood up straight,\nside by side.",
+              "What if it hit the pot\nand knocked it over?",
+              "Two leaves outside the lane.\nOne marble inside.",
+              "A voice came from card five,\nthe Hierophant."
+            ],
+            "ja": [
+              "肖像画のまねをして、\nぐっとあごを突き出した。",
+              "王冠をかぶって一歩。\n机がガタンと揺れた。",
+              "あと二回試しても、\nくちばしが痛いだけだった。",
+              "落ちる寸前に、\n先生が受け止めてくれた。",
+              "もう羽がぷるぷるしてきた。",
+              "紙なら、一枚だけあった。",
+              "豆の葉が二枚、並んで\nぴんと顔を上げていた。",
+              "鉢にぶつかって倒したら\n大変だもん。",
+              "道の外には豆の葉が二枚。\n道の中にはビー玉一つ。",
+              "そのとき、５番の教皇の\nカードから声がした。"
+            ]
+          }
         }
       ]
     },
@@ -461,6 +516,67 @@
               "彼が一歩近づいて、\n背中が流し台に当たった。",
               "「知ってます」\n廊下を足音が通り過ぎた。\n耳元に彼の吐息が触れた。",
               "扉が閉まった。また私だけ、\nジェットコースターに乗ったまま。"
+            ]
+          }
+        },
+        {
+          "id": "ep5",
+          "date": "2026.12.25",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 24,
+          "titles": {
+            "kr": "5화 - 해석된 징조",
+            "en": "Ep.5 - Interpreted Signs",
+            "ja": "第5話 - 解釈された兆し"
+          },
+          "epigraphs": {
+            "kr": "“보는 눈만 없었으면…”\n그 목소리가 아직 귓가에 맴돌았다.",
+            "en": "“If we’d been alone…”\nI could still hear his voice.",
+            "ja": "「人目がなければ…」\nまだあの声が耳に残っていた。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "“보는 눈만 없었으면…”\n그 목소리가 아직 귓가에 맴돌았다.",
+              "과거, 현재, 미래.\n한 장씩 뒤집었다.",
+              "낮에 그 사람이 속삭인 순간,\n내가 먼저 눈을 감을 뻔했다.",
+              "그때 이불 위에서\n짧은 진동이 울렸다.",
+              "‘여보세요’ 한마디에\n다 들킨 거야?",
+              "운전면허를 꺼내 본 게\n언제더라.",
+              "“아침 아홉 시에 갈게요.\n지금도 가는 길인데?”",
+              "“어차피 예쁠 테니까.”",
+              "숨을 골랐다. 미리 연락도 없이\n오다니, 진짜 매너 없다고 해야지.",
+              "젖은 머리카락이\n그의 손끝을 따라 넘어갔다.",
+              "악마 카드 얘기는\n쏙 빼고 대답했다.",
+              "그의 손이 내 어깨에 닿자\n머릿속에서 바퀴가 돌았다."
+            ],
+            "en": [
+              "“If we’d been alone…”\nI could still hear his voice.",
+              "Past, present, future.\nI turned them over one by one.",
+              "When he whispered today,\nI nearly closed my eyes first.",
+              "A buzz came from the duvet.",
+              "All that from one “hello”?",
+              "When did I last even\ntake out my license?",
+              "“I’ll be there at nine tomorrow.\nI’m on my way there now, too.”",
+              "“You’ll look lovely either way.”",
+              "Catch your breath. Tell him\nhow rude it is to just show up.",
+              "His fingertips tucked a damp\nstrand behind my ear.",
+              "I left out the bit\nabout the Devil.",
+              "His hands touched my shoulders.\nThe wheel spun in my head."
+            ],
+            "ja": [
+              "「人目がなければ…」\nまだあの声が耳に残っていた。",
+              "過去、現在、未来。\n一枚ずつ、めくった。",
+              "昼間、耳元でささやかれて、\n私から目を閉じそうだった。",
+              "そのとき、布団の上で\nスマホが震えた。",
+              "「もしもし」だけで\n全部ばれたの？",
+              "最後に免許証を出したの、\nいつだっけ。",
+              "「朝九時に迎えに行くよ。\n今も向かってるけどね」",
+              "「どうせ、かわいいから」",
+              "息を整えた。いきなり来るなんて\nマナー違反だと言ってやろう。",
+              "彼の指が濡れた髪を\n耳にかけた。",
+              "「悪魔」のことは\n黙っておいた。",
+              "彼の手が肩に触れた瞬間、\n頭の中で車輪が回った。"
             ]
           }
         }
@@ -684,6 +800,73 @@
               "背中に浴びた怒鳴り声は、\n回転扉の向こうに置いてきた。",
               "その夜、ミンソから便りが届いた。\n隅の席で、カップを持つ手が\nぴたりと止まった。",
               "「ええ、刑事さんの\nメモのおかげですって」\nお茶に映ったジヒョクが笑っていた。"
+            ]
+          }
+        },
+        {
+          "id": "ep5",
+          "date": "2026.12.25",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 28,
+          "titles": {
+            "kr": "5화 - 거꾸로 걷는 고양이",
+            "en": "Ep.5 - The Cat Who Walks Backwards",
+            "ja": "第5話 - 後ろ向きに歩く猫"
+          },
+          "epigraphs": {
+            "kr": "십 년 전 불길 속에서 다친 왼쪽 무릎이\n일기예보보다 한발 빨랐다.",
+            "en": "His left knee, hurt in a fire\nten years ago, always beat\nthe forecast.",
+            "ja": "十年前の火事で痛めた左膝は\n天気予報よりも早く雨を告げた。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "십 년 전 불길 속에서 다친 왼쪽 무릎이\n일기예보보다 한발 빨랐다.",
+              "젖은 중절모를 품은 노신사가\n발치를 내려다보며 기다렸다.",
+              "“며칠째 보이질 않아서…”\n떨리는 손이 사진을 꺼냈다.",
+              "지혁이 고개를 들었을 때,\n은조는 텅 빈 바닥에 손을 내밀었다.",
+              "은조의 시선은 여전히\n구두 옆에 머물러 있었다.",
+              "“나비도 좀 쉬어야죠.”",
+              "그 한마디에 지혁의 손이 움찔했다.",
+              "“일어날 생각도 없던 나를\n그 조그만 게 끌어당겼어.”",
+              "“한 걸음 다가가면\n딱 한 걸음 멀어지고…”",
+              "“달은 길을 비춰 주지만\n때로는 길을 잃게도 하죠.”",
+              "“그날 밤 떠난 나비가\n자꾸 뒤를 돌아보는 거예요.”",
+              "“내가 죽인 것 같아서…”\n“할아버지 탓이 아니에요.”",
+              "손끝에 따뜻한 것이 스쳤다.\n노인의 굽은 등이 조금 펴져 있었다.",
+              "그런데 찻잔은 비어 있었다."
+            ],
+            "en": [
+              "His left knee, hurt in a fire\nten years ago, always beat\nthe forecast.",
+              "Wet hat to his chest, the old man\nwaited for someone at his feet.",
+              "“He’s been gone for days.”\nTrembling hands drew out a photo.",
+              "Ji-hyeok looked up. Eun-jo was\nreaching out to thin air.",
+              "Eun-jo was still watching\nthe space beside his shoes.",
+              "“Nabi needs a rest, too.”",
+              "Ji-hyeok’s hand twitched.",
+              "“I’d given up. And there he was,\nso tiny, tugging with all his might.”",
+              "“One step toward him,\nand he takes one step back.”",
+              "“Moonlight can show us the way.\nIt can lead us astray, too.”",
+              "“Nabi died that night. He keeps\nlooking back to check on you.”",
+              "“I felt like I’d killed him.”\n“It wasn’t your fault.”",
+              "Warmth brushed his fingertips.\nThe old man stood a little taller.",
+              "And yet the cup was empty."
+            ],
+            "ja": [
+              "十年前の火事で痛めた左膝は\n天気予報よりも早く雨を告げた。",
+              "濡れた帽子を胸に抱き、老紳士は\n足元の誰かを待っていた。",
+              "「もう何日も姿が見えなくて…」\n震える手で写真を取り出した。",
+              "ジヒョクが顔を上げると、\nウンジョは何もない床に\n手を伸ばしていた。",
+              "ウンジョはまだ靴の脇に\n目を向けたままだった。",
+              "「ナビもひと休みしましょうね」",
+              "その一言にジヒョクの手が動いた。",
+              "「立つ気もなかった私を、\nあんな小さな体で引っ張って」",
+              "「一歩近づくと、\n一歩だけ遠ざかって…」",
+              "「月は道を照らしてくれます。\n時には迷わせもします」",
+              "「あの夜に旅立ったナビが、\n何度も振り返ってしまうんです」",
+              "「私のせいで死んだようで…」\n「あなたのせいじゃありません」",
+              "指先にぬくもりが触れた。\n老人の背中が少し伸びていた。",
+              "それなのに、カップは空だった。"
             ]
           }
         }
@@ -913,6 +1096,73 @@
               "近いし、健診は無料だし、\nあのえくぼもまた見られるし。",
               "病院にワンピース？\nほら、礼儀ってものが…。",
               "エレベーターの前で鏡を見て、\nまたあの目を見逃した。"
+            ]
+          }
+        },
+        {
+          "id": "ep5",
+          "date": "2026.12.25",
+          "likes": 0,
+          "rating": 0,
+          "cutCount": 28,
+          "titles": {
+            "kr": "5화 - 옆집 남자의 비밀",
+            "en": "Ep.5 - The Neighbor's Secret",
+            "ja": "第5話 - 隣人の秘密"
+          },
+          "epigraphs": {
+            "kr": "다정한 동물병원. 무료 검진권이 없었으면\n나는 문 앞에서 돌아섰을 거다.",
+            "en": "Dajeong Animal Clinic. Without\nthat free checkup, I’d have\nturned right back around.",
+            "ja": "タジョン動物病院。無料券が\nなければ、入口で引き返してた。"
+          },
+          "epigraphSlots": {
+            "kr": [
+              "다정한 동물병원. 무료 검진권이 없었으면\n나는 문 앞에서 돌아섰을 거다.",
+              "원장님이 재미로 만든 거래.\n그 원장님이 누구냐면…",
+              "옆집 강시우 쌤.\n안경까지 쓰시면 반칙이죠.",
+              "노란 별이 다 구겨지도록\n검진권을 꼭 쥐고 있었다.",
+              "“오, 체격이 좋네요.”\n거기까진 웃고 있었다.",
+              "나? 아니, 시선이 한 뼘 더 아래였다.\n“진짜… 선생님이세요?”",
+              "눈물이 그렁그렁한 채\n쌤이 손을 내밀자마자…",
+              "묘르신이 하악질까지 했다.\n나는 얼른 녀석을 안아 들었다.",
+              "거부? 하시는? 겁니까?\n지금 고양이한테 극존칭을?",
+              "모시던 분? 누가 누구를?",
+              "어디서 데려왔냐고 물으시길래\n집 앞 분리수거장이라고 했다.",
+              "[신경 꺼라.]\n귀만 쫑긋대더니, 집에 오자 폰이 울렸다.",
+              "개꿈 한번 요란하네.\n다음 날 출근길, 옆집 문이 열렸다.",
+              "내 인사는 허공에 남았다.\n쌤이 고개를 숙인 건 내 뒤의 고양이한테."
+            ],
+            "en": [
+              "Dajeong Animal Clinic. Without\nthat free checkup, I’d have\nturned right back around.",
+              "The director made it as a joke.\nAnd the director was…",
+              "Dr. Kang Si-woo. My neighbor.\nThose glasses? So unfair.",
+              "I’d held on so tight I’d crumpled\nevery yellow star on the ticket.",
+              "“That’s quite a build.”\nHe was still smiling then.",
+              "Me? No. He was looking lower.\n“Is it really you, Teacher?”",
+              "His eyes shone with tears.\nHe reached out, and…",
+              "Myoreusin hissed, too.\nI scooped him up in a hurry.",
+              "Excuse me? Why was he talking\nto my cat like royalty?",
+              "He used to serve WHO?",
+              "He asked where I’d found him.\n“By the recycling bins outside.”",
+              "[Mind your own business.]\nOne ear twitched. Back home,\nmy phone buzzed.",
+              "What a ridiculous dream.\nNext morning, on my way out,\nI heard the door next door open.",
+              "My greeting hung in the air.\nHe’d bowed to the cat behind me."
+            ],
+            "ja": [
+              "タジョン動物病院。無料券が\nなければ、入口で引き返してた。",
+              "院長先生が遊びで作ったんだって。\nで、その院長先生はというと…",
+              "お隣のカン・シウ先生。\n眼鏡までかけるなんて反則です。",
+              "握りしめすぎて、券の黄色い星が\n全部しわくちゃになってた。",
+              "「おお、立派な体格ですね」\nそこまでは笑っていた。",
+              "私？ 違う。視線はもっと下。\n「本当に…先生ですか？」",
+              "涙ぐんだ先生が\n手を差し伸べた瞬間…",
+              "ミョルシンがシャーッと威嚇した。\n私は慌てて抱き上げた。",
+              "お断りされたと思ってる？\nしかも、猫相手にその敬語？",
+              "お仕えした？ 誰が誰に？",
+              "どこで拾ったか聞かれたので、\n家の前のごみ置き場だと答えた。",
+              "［気にするな］\n耳だけがぴくりと動いた。\n家に着くとスマホが鳴った。",
+              "なんて変な夢。\n翌朝、出勤しようとしたら\n隣のドアが開いた。",
+              "私の挨拶だけ宙に浮いた。\n先生がお辞儀したのは私の後ろの猫。"
             ]
           }
         }
